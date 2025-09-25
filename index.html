@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Tela de Cadastro</title>
+  <style>
+   
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Imagem da Taça Libertadores sem fundo -->
+    <img src="imagens/liberta.png" alt="Taça Libertadores" class="trophy">
+
+    <h2>Cadastro TRICOLOR</h2>
+    <form method="post"action = 'php/login.php'>
+      <!-- Campo Nome -->
+      <div class="input-group">
+        <label for="nome">Nome</label>
+        <input type="text" name="nome" placeholder="Digite seu nome" required>
+      </div>
+
+      <!-- Campo E-mail -->
+      <div class="input-group">
+        <label for="email">E-mail</label>
+        <input type="email" name="email" placeholder="Digite seu e-mail" required>
+      </div>
+
+      <!-- Campo Senha -->
+      <div class="input-group">
+        <label for="senha">Senha</label>
+        <input type="password" name="senha" placeholder="Digite sua senha" required>
+      </div>
+
+      <!-- Campo cpf -->
+      <div class="input-group">
+        <label for="cpf">CPF</label>
+        <input type="text" name="cpf" placeholder="Digite seu cpf" required>
+      </div>
+
+      <!--Campo RM-->
+      <div class="input-group">
+        <label for="rm">RM</label>
+        <input type="text" name="rm" placeholder="Digite seu rm" required>
+      </div>
+
+      <!-- Botão de Cadastro -->
+      <button type="submit" name="cadastrar" >Cadastrar</button>
+    </form>
+  </div>
+</body>
+</html>
